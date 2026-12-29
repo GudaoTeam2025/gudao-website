@@ -1,0 +1,35 @@
+/* GUDAO 1st Anniversary Wallpaper Collection */
+.anniversary-section{background:#262C31;color:#fff;padding:clamp(54px,7vw,100px) 0;border-bottom:8px solid #FF8510}
+.anniversary-wrap{width:min(1180px,calc(100% - 36px));margin:auto}
+.anniversary-head{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:34px}
+.anniversary-kicker,.wallpaper-type{color:#FF8510;font:700 13px "Khand",sans-serif;letter-spacing:.19em}
+.anniversary-head h2{font-family:"Khand","GenSekiGothicTC",sans-serif;font-size:clamp(42px,6vw,78px);line-height:1.07;margin:12px 0 18px}
+.anniversary-head h2 span{display:block;color:#FF8510}
+.anniversary-desc{max-width:640px;color:#c4c9c9;line-height:1.9}
+.anniversary-stamp{flex:0 0 auto;border:1px solid #FF8510;padding:17px 21px;color:#FF8510;font:700 26px "Khand",sans-serif;letter-spacing:.08em}
+.wallpaper-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:20px;align-items:stretch}
+.wallpaper-card{min-width:0;background:#343b40;border:1px solid #52595c;overflow:hidden}
+.wallpaper-preview{position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#15191d,#384248);height:350px}
+.wallpaper-preview img{display:block;width:100%;height:100%;object-fit:contain}
+.wallpaper-mobile img{width:auto;max-width:100%}
+.wallpaper-ratio{position:absolute;left:15px;top:15px;background:#FF8510;color:#262C31;font:700 14px "Khand",sans-serif;padding:5px 12px;letter-spacing:.09em}
+.missing-label{display:none;position:absolute;bottom:25px;color:#bec6c7;font-size:14px}
+.image-missing img{display:none}.image-missing .missing-label{display:block}
+.wallpaper-info{display:flex;align-items:end;justify-content:space-between;gap:20px;padding:25px}
+.wallpaper-info h3{margin:5px 0;font-size:27px;color:#fff}
+.wallpaper-info p{margin:0;color:#c0c6c8;font-size:13px}
+.wallpaper-download{display:inline-flex;align-items:center;justify-content:space-between;gap:18px;flex:0 0 auto;background:#FF8510;color:#262C31!important;padding:12px 18px;text-decoration:none;font-weight:800;border:1px solid #FF8510;min-height:48px}
+.wallpaper-download:hover,.wallpaper-download:focus-visible{background:#fff;border-color:#fff}
+.wallpaper-note{margin:22px 0 0;color:#b7bfc0;font-size:13px;line-height:1.8}
+@media(max-width:900px){.wallpaper-grid{grid-template-columns:1fr}.wallpaper-preview{height:330px}.wallpaper-mobile img{height:100%}}
+@media(max-width:620px){.anniversary-head{display:block}.anniversary-stamp{display:inline-block;margin-top:15px}.wallpaper-preview{height:270px}.wallpaper-info{display:block;padding:20px}.wallpaper-download{margin-top:18px;width:100%}}
+
+/* V2: six device layouts */
+.wallpaper-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.wallpaper-preview{height:270px}
+.wallpaper-preview img{width:100%;height:100%;object-fit:contain}
+.wallpaper-info{display:flex;flex-direction:column;align-items:stretch;gap:15px}
+.wallpaper-download{justify-content:space-between;width:100%;margin-top:auto}
+.wallpaper-ratio{font-size:12px}
+@media(max-width:900px){.wallpaper-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.wallpaper-grid{grid-template-columns:1fr}.wallpaper-preview{height:320px}.wallpaper-info{display:flex}.wallpaper-download{margin-top:0}}
